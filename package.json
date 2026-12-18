@@ -1,0 +1,15 @@
+{
+  "name": "deskmind",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI helpdesk on the MERN stack: an agent triages, prioritises and drafts replies for every ticket",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "dev": "npm run dev --prefix server",
+    "test": "npm test --prefix server",
+    "eval": "npm run eval --prefix server"
+  },
+  "license": "MIT"
+}

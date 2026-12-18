@@ -1,0 +1,22 @@
+[
+ {"t":"Money gone from my account twice for one order, need it back","c":"billing","p":"P3"},
+ {"t":"Where can I get last quarter's tax invoice copy","c":"billing","p":"P4"},
+ {"t":"You billed me for premium but I'm on the basic plan","c":"billing","p":"P4"},
+ {"t":"Stop renewing my plan, I don't want to be charged again","c":"billing","p":"P4"},
+ {"t":"URGENT production dashboard is down for all users since 9am","c":"technical","p":"P1"},
+ {"t":"File upload fails with a server error every single time","c":"technical","p":"P4"},
+ {"t":"After the latest update the app freezes on startup","c":"technical","p":"P4"},
+ {"t":"Reports page takes two minutes to load, really frustrated","c":"technical","p":"P3"},
+ {"t":"Reset link never comes to my inbox, cannot log in","c":"account","p":"P3"},
+ {"t":"OTP for two factor keeps saying invalid","c":"account","p":"P4"},
+ {"t":"Need to change the admin of our workspace to my colleague","c":"account","p":"P4"},
+ {"t":"My account got locked, I have a client demo immediately!!","c":"account","p":"P2"},
+ {"t":"Package came with the glass broken inside","c":"shipping","p":"P4"},
+ {"t":"Order is a week late and tracking has no update","c":"shipping","p":"P3"},
+ {"t":"Got someone else's product in my box","c":"shipping","p":"P4"},
+ {"t":"Courier says delivered but nothing at my door, worst service","c":"shipping","p":"P3"},
+ {"t":"Would love to see a calendar view for tasks","c":"feature","p":"P4"},
+ {"t":"Can you add WhatsApp notifications in a future release","c":"feature","p":"P4"},
+ {"t":"Suggestion: let admins set custom roles","c":"feature","p":"P4"},
+ {"t":"It would help if search supported filters by date","c":"feature","p":"P4"}
+]

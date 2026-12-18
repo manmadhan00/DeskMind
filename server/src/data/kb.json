@@ -1,0 +1,15 @@
+[
+ {"id":"KB-101","category":"billing","title":"Duplicate or failed-payment charges","body":"If a payment failed but money was deducted, banks reverse it automatically within 5-7 working days. Duplicate charges are refunded to the original payment method once billing verifies the transaction ID."},
+ {"id":"KB-102","category":"billing","title":"Downloading invoices","body":"Invoices including GST invoices are available under Settings > Billing > Invoices. Each invoice can be downloaded as PDF."},
+ {"id":"KB-103","category":"billing","title":"Cancelling a subscription","body":"Go to Settings > Billing > Plan and choose Cancel. Auto debit stops at the end of the current billing cycle."},
+ {"id":"KB-201","category":"technical","title":"Fixing crashes and blank screens","body":"Update to the latest app version, clear the cache and sign in again. If the crash continues, share the device model and app version so engineering can reproduce it."},
+ {"id":"KB-202","category":"technical","title":"Upload and export errors","body":"Uploads are limited to 25 MB per file. Error 500 during upload or export is usually temporary; retry after a few minutes and check the status page."},
+ {"id":"KB-203","category":"technical","title":"Integration authentication failures","body":"Reconnect the integration from Settings > Integrations. Expired tokens are the most common cause of integration auth errors."},
+ {"id":"KB-301","category":"account","title":"Password reset email not arriving","body":"Check the spam folder and confirm the email address is correct. Reset links expire after 30 minutes; request a new one if needed."},
+ {"id":"KB-302","category":"account","title":"Locked accounts and two-factor issues","body":"Accounts unlock automatically after 30 minutes. For two-factor problems, make sure the phone clock is set to automatic time."},
+ {"id":"KB-303","category":"account","title":"Managing team members","body":"Workspace admins can invite users from Settings > Team. Ownership can be transferred by the current owner only."},
+ {"id":"KB-401","category":"shipping","title":"Late or missing deliveries","body":"If tracking shows no update for 72 hours, we raise a trace with the courier. Orders marked delivered but not received are investigated within 48 hours."},
+ {"id":"KB-402","category":"shipping","title":"Damaged, wrong or missing items","body":"Share photos of the package and item within 7 days of delivery. We send a free replacement or a full refund once verified."},
+ {"id":"KB-403","category":"shipping","title":"Changing delivery address","body":"The delivery address can be changed until the order is shipped, from Orders > Manage."},
+ {"id":"KB-501","category":"feature","title":"How feature requests are handled","body":"Feature requests are logged on the product roadmap board and reviewed every sprint. Popular requests are prioritised and you will be notified when they ship."}
+]

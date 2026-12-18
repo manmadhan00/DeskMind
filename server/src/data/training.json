@@ -1,0 +1,62 @@
+{
+  "billing": [
+    "I was charged twice for my subscription this month",
+    "refund my payment please the invoice amount is wrong",
+    "my credit card was debited but the order shows unpaid",
+    "how do I download the GST invoice for last month",
+    "the price on my bill is higher than the plan I selected",
+    "cancel my subscription and stop the auto debit",
+    "payment failed but money got deducted from my bank account",
+    "need a refund for the duplicate charge",
+    "upgrade my plan and send the revised invoice",
+    "coupon discount was not applied at checkout"
+  ],
+  "technical": [
+    "the app crashes when I open the dashboard",
+    "getting error 500 when I upload a file",
+    "the page is very slow and keeps loading forever",
+    "API returns timeout errors since this morning",
+    "export to excel button is not working",
+    "notifications stopped working after the update",
+    "the mobile app shows a blank white screen",
+    "sync between devices is broken and data is missing",
+    "integration with slack keeps failing with an auth error",
+    "the website is down for our whole team"
+  ],
+  "account": [
+    "I forgot my password and the reset email never arrives",
+    "cannot sign in to my account it says invalid credentials",
+    "please change the email address on my account",
+    "my account is locked after too many attempts",
+    "how do I add a new user to our team workspace",
+    "two factor authentication code is not working",
+    "delete my account and all my personal data",
+    "I want to transfer ownership of the workspace",
+    "login page keeps redirecting me back",
+    "update my phone number and profile name"
+  ],
+  "shipping": [
+    "my order has not been delivered yet it is a week late",
+    "the parcel arrived damaged and the box was broken",
+    "tracking number shows no updates for five days",
+    "I received the wrong item in my package",
+    "change the delivery address for my order",
+    "courier marked delivered but I did not get anything",
+    "when will my order be shipped",
+    "item missing from the package only two of three arrived",
+    "return pickup was not done by the courier",
+    "need faster delivery can I upgrade to express shipping"
+  ],
+  "feature": [
+    "it would be great if you add dark mode",
+    "please add an option to export reports as pdf",
+    "feature request bulk edit for multiple records",
+    "can you support integration with google calendar",
+    "we would love a keyboard shortcut for search",
+    "suggestion add tamil language support",
+    "would like scheduled reports sent by email every week",
+    "please allow custom fields on the customer form",
+    "add an api endpoint for creating invoices",
+    "idea let us pin important items to the top"
+  ]
+}
